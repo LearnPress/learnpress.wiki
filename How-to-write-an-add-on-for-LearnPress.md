@@ -1,18 +1,18 @@
 ##Introduction  
-You can easily write an add-on for LearnPress. All you need is an idea and completing a few step for your addon to work with LearnPress. Here they are:  
+You can easily write an add-on for LearnPress. All you need is an idea and completing a few steps for your add-on to work with LearnPress. Here they are:  
 <hr>
 
 ##Step 1: Register an add-on  
 ###Function:  
 	*<?php learn_press_addon_register( $slug, $args ) ?>*  
-This function register your add on to LearnPress, so it can appear in LearnPress add-on list and when users enable your add-on, it will run.  
+This function registers your add on to LearnPress, so it can appear in LearnPress add-on list and when users enable your add-on, it will run accordingly.  
 <hr>
 
 ###Parameters  
 **$slug**  
   (string)(*required*)The slug name for you add-on  
 **$args**  
-  (array)(*required*) The array representing the elements that providing information about your add-on  
+  (array)(*required*) The array represent the elements that provide information about your add-on  
   Default: none  
 
   	$addon = array(
