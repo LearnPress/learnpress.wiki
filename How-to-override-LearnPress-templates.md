@@ -1,0 +1,4 @@
+##How to override templates of LearnPress
+The **template files** of LearnPress are contained inside of folder */templates*, here you can find all the LearnPress markup pages for **Archive Courses**, **Single Course**, **Quiz**, etc. If you open these files you will notice they all contain a lot of hooks which will allow you to add more content without having to edit the template files themselves. 
+
+In order to **override** LearnPress templates, you just need to copy the folder */template* from LearnPress directory to you theme directory, then rename that folder to *learnpress*. After that, you can safely edit all the file in *learnpress* folder and free from worried that when you upgrade LearnPress can affect your theme.
