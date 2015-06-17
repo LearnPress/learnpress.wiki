@@ -13,4 +13,4 @@ If you don't want to use this feature, simply remove it in your theme function f
  
     remove_filter( 'embed_oembed_html', 'learn_press_custom_embed_video', 10, 4 );
 
-We also provide a button "Embed" to custom embed a full-width video after you remove the filter above.  
+We also provide a button **Embed** to custom embed a full-width video after you remove the filter above.  
