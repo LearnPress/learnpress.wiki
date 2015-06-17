@@ -1,0 +1,1 @@
+Related courses is a part of LearnPress. You can call out function *learn_press_get_related_courses()* then hook the template you want to somewhere in your theme. (this tutorial is a draft version - update soon)
