@@ -5,6 +5,7 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
 - **LearnPress add-ons**  
     - [Embed Full-width Video](https://github.com/LearnPress/LearnPress/wiki/Embed-Full-width-Video)  
     - [Add related course](https://github.com/LearnPress/LearnPress/wiki/Add-related-courses)  
+    - [LearnPress Assignment](https://gist.github.com/halink0803/1ecaccc44683046a4a69)
 - **Customize Learnpress**  
     - [How to override LearnPress template](https://github.com/LearnPress/LearnPress/wiki/How-to-override-LearnPress-templates)  
 - **Contribute to LearnPress**  
