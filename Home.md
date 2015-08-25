@@ -2,6 +2,11 @@
 Here we come Documentation, tutorial and everything about LearnPress core and add-ons.  
   
 - **Getting Started with LearnPress**  
+    - [LearnPress Course]()  
+    - [LearnPress Lesson]()
+    - [LearnPress Quiz]()
+    - [LearnPress Question]()
+    - [LearnPress Settings]()
 - **LearnPress add-ons**  
     - [Embed Full-width Video](https://github.com/LearnPress/LearnPress/wiki/Embed-Full-width-Video)  
     - [Add related course](https://github.com/LearnPress/LearnPress/wiki/Add-related-courses)  
