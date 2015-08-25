@@ -9,5 +9,5 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
 - **Customize Learnpress**  
     - [How to override LearnPress template](https://github.com/LearnPress/LearnPress/wiki/How-to-override-LearnPress-templates)  
 - **Contribute to LearnPress**  
-    - [Translating LearnPress]()  
+    - [Translating LearnPress](https://gist.github.com/halink0803/035ba7678e2c8731d790)  
     - [How to write an add-on for LearnPress](https://github.com/LearnPress/LearnPress/wiki/How-to-write-an-add-on-for-LearnPress)  
