@@ -13,6 +13,7 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress Assignment](https://gist.github.com/halink0803/1ecaccc44683046a4a69)
 - **Customize Learnpress**  
     - [How to override LearnPress template](https://github.com/LearnPress/LearnPress/wiki/How-to-override-LearnPress-templates)  
+    - [LearnPress theming]()
 - **Contribute to LearnPress**  
     - [Translating LearnPress](https://gist.github.com/halink0803/035ba7678e2c8731d790)  
     - [How to write an add-on for LearnPress](https://github.com/LearnPress/LearnPress/wiki/How-to-write-an-add-on-for-LearnPress)  
