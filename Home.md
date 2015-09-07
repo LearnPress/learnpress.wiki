@@ -18,8 +18,6 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress Prerequisites]()
     - [LearnPress Wishlist]()
     - [LearnPress Offline Payment]()
-    - [LearnPress Random Quiz]()
-    - [LearnPress Certificate]()
 - **Learnpress Premium Add-ons**  
     - [LearnPress Co-Instructor]()
     - [LearnPress Collection]()
@@ -27,6 +25,8 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [Learnpress Sorting Choice]()
     - [Learnpress Stripe payment]()
     - [LearnPress WooCommerce Integration]()
+    - [LearnPress Random Quiz]()
+    - [LearnPress Certificate]()
     - [LearnPress Content Drip Add-on](https://gist.github.com/halink0803/475df402ea11bbeaff3b)
     - [LearnPress Assignment](https://gist.github.com/halink0803/1ecaccc44683046a4a69)  
     - [LearnPress Course Gradebook](https://gist.github.com/halink0803/3cf739f87953bd895950)
