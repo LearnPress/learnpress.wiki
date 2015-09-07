@@ -7,7 +7,7 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress Quiz]()
     - [LearnPress Question]()
     - [LearnPress Settings]()
-- **LearnPress add-ons**  
+- **LearnPress Free Add-ons**  
     - [Embed Full-width Video](https://github.com/LearnPress/LearnPress/wiki/Embed-Full-width-Video)  
     - [Add related course](https://github.com/LearnPress/LearnPress/wiki/Add-related-courses)  
     - [LearnPress bbPress Integration]()
@@ -20,7 +20,7 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress Offline Payment]()
     - [LearnPress Random Quiz]()
     - [LearnPress Certificate]()
-**Learnpress Premium Add-ons**  
+- **Learnpress Premium Add-ons**  
     - [LearnPress Co-Instructor]()
     - [LearnPress Collection]()
     - [LearnPress myCREd integration]()
