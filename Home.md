@@ -2,11 +2,11 @@
 Here we come Documentation, tutorial and everything about LearnPress core and add-ons.  
   
 - **Getting Started with LearnPress**  
-    - [LearnPress Course]()  
-    - [LearnPress Lesson]()
-    - [LearnPress Quiz]()
-    - [LearnPress Question]()
-    - [LearnPress Settings]()
+    - [LearnPress Course](https://github.com/LearnPress/LearnPress/wiki/LearnPress-Course)  
+    - [LearnPress Lesson](https://github.com/LearnPress/LearnPress/wiki/LearnPress-Lesson)
+    - [LearnPress Quiz](https://github.com/LearnPress/LearnPress/wiki/LearnPress-Quiz)
+    - [LearnPress Question](https://github.com/LearnPress/LearnPress/wiki/LearnPress-Question)
+    - [LearnPress Settings](https://github.com/LearnPress/LearnPress/wiki/LearnPress-Settings)
 - **LearnPress Free Add-ons**  
     - [Embed Full-width Video](https://github.com/LearnPress/LearnPress/wiki/Embed-Full-width-Video)  
     - [Add related course](https://github.com/LearnPress/LearnPress/wiki/Add-related-courses)  
@@ -32,7 +32,7 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress Course Gradebook](https://gist.github.com/halink0803/3cf739f87953bd895950)
 - **Customize Learnpress**  
     - [How to override LearnPress template](https://github.com/LearnPress/LearnPress/wiki/How-to-override-LearnPress-templates)  
-    - [LearnPress theming]()
+    - [LearnPress theming](https://github.com/LearnPress/LearnPress/wiki/LearnPress-theming)
 - **Contribute to LearnPress**  
     - [Translating LearnPress](https://gist.github.com/halink0803/035ba7678e2c8731d790)  
     - [How to write an add-on for LearnPress](https://github.com/LearnPress/LearnPress/wiki/How-to-write-an-add-on-for-LearnPress)  
