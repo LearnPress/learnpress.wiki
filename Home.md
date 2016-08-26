@@ -35,4 +35,4 @@ Here we come Documentation, tutorial and everything about LearnPress core and ad
     - [LearnPress theming](https://github.com/LearnPress/LearnPress/wiki/LearnPress-theming)
 - **Contribute to LearnPress**  
     - [Translating LearnPress](https://gist.github.com/halink0803/035ba7678e2c8731d790)  
-    - [How to write an add-on for LearnPress](https://github.com/LearnPress/LearnPress/wiki/How-to-write-an-add-on-for-LearnPress)  
+    - [How to write an add-on for LearnPress](https://github.com/LearnPress/LearnPress/wiki/How-to-write-an-add-on-for-LearnPress)
