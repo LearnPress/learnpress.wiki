@@ -18,9 +18,9 @@ This function registers your add on to LearnPress, so it can appear in LearnPres
 
 ### Parameters
 
-**$slug**
+* **$slug**
   (string)(*required*)The slug name for you add-on
-**$args**
+* **$args**
   (array)(*required*) The array represent the elements that provide information about your add-on
   Default: none
 
