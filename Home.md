@@ -1,4 +1,4 @@
-###Welcome to the LearnPress wiki!  
+### Welcome to the LearnPress wiki!  
 Here we come Documentation, tutorial and everything about LearnPress core and add-ons.  
   
 - **Getting Started with LearnPress**  
