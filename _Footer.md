@@ -1,1 +1,1 @@
-My plugin
+My plugin LEARNPRESS !
