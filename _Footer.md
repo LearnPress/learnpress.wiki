@@ -1,2 +1,0 @@
-My plugin LEARNPRESS !
-g
